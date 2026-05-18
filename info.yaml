@@ -1,0 +1,147 @@
+name: Yuri Almir Pinto
+email: yurialmirp@gmail.com
+phone:
+  raw: "+5545991437323"
+  pretty: "(+55) 45 99143-7323"
+github: github.com/Yuri-Almir-Pinto
+linkedin: linkedin.com/in/yuri-almir-pinto
+en_us:
+  experience: EXPERIENCE
+  skills: SKILLS
+  certifications: CERTIFICATIONS
+  academic_background: EDUCATION
+  experience_list:
+  - title: Junior C# ASP.NET Developer
+    organization: Soft-TI Informática
+    date: September 2025 - Present
+    location: Foz do Iguaçu, PR, Brazil
+    points:
+    - Developed and delivered *100+ new features* across Financial, Operational, Fleet, and Warehouse modules using C\#, ASP.NET, and SQL Server.
+    - Improved and modernized a legacy logistics ERP system, ensuring critical operations for *20+ transportation 
+      companies* by adapting complex business rules.
+    - Optimized operational report generation by creating automated standards, *reducing development time by 50%* and delivering over *30 custom reports*.
+    - Implemented programming logic for complex labor regulations and asset management, ensuring data integrity 
+      and automated calculations within the financial module.
+    - Collaborated directly with operational stakeholders to translate logistics needs into technical requirements, 
+      focusing on reducing bottlenecks and increasing the system's operational efficiency.
+    - Utilized Kanban in an agile environment to manage continuous delivery, accelerating deployment cycles for 
+      *daily feature releases and critical bug fixes*.
+  - title: Intern C# ASP.NET Developer
+    organization: Foz do Iguaçu City Hall
+    date: October 2023 - February 2025
+    location: Foz do Iguaçu, PR, Brazil
+    points:
+    - Developed governmental systems with social impact, digitizing processes and serving *2 departments/secretariats* of the public administration.
+    - Worked as a Full Stack developer, building back-end logic with C\#, ASP.NET, and MVC architecture, implementing *over 20 new features*.
+    - Created and designed *5+ responsive user interfaces* (Front-end) focused on the usability of public servants, 
+      using JavaScript, jQuery, HTML/CSS, and Bootstrap.
+  - title: Intern C# ASP.NET Developer
+    organization: Soft-TI Informática
+    date: September 2022 - October 2022
+    location: Foz do Iguaçu, PR, Brazil
+    points:
+    - Engaged in an initial technical immersion in the GTI System architecture, focused on mapping logistics 
+      business rules and supporting basic development routines.
+    - Gained foundational practical experience that established a knowledge base regarding the company's ERP, 
+      *enabling a later return* as a Junior Developer.
+  skills_list:
+  - category: Programming Languages
+    items: C#, JavaScript/TypeScript, Python
+  - category: Frameworks
+    items: ".NET Core, ASP.NET, Entity Framework, AngularJS"
+  - category: Libraries
+    items: jQuery, Bootstrap 5
+  - category: Databases
+    items: SQL Server, MySQL, PostgreSQL
+  - category: Tools
+    items: Crystal Reports
+  - category: Languages
+    items: Portuguese (Native), English (Bilingual)
+  certifications_list:
+  - text: 'ASP.NET Core Training: build applications with C#, .NET, Entity Framework, and LINQ'
+    link: https://cursos.alura.com.br/degree/certificate/3c1e4a48-d04e-4838-9223-3712a18eda09
+  - text: 'C# Web Training: build applications using ASP.NET'
+    link: https://cursos.alura.com.br/degree/certificate/81a6d0c1-5471-4737-9128-bf34ab470ac0
+  - text: C# Best Practices Training
+    link: https://cursos.alura.com.br/degree/certificate/1a356387-655d-48be-b501-26a4f1284d08
+  - text: 'Bootstrap 5 Training: development of responsive and attractive websites'
+    link: https://cursos.alura.com.br/degree/certificate/1feb17e8-6baf-4cd4-a6f7-85f77b8e5aab
+  - text: .NET Testing Training
+    link: https://cursos.alura.com.br/degree/certificate/6a173f20-f77b-46fa-8cf3-e0032a19c27a
+  academic_list:
+  - degree: Degree in Systems Analysis and Development
+    date: April 2021 - April 2025
+    institution: IFPR - Federal Institute of Paraná
+    location: Foz do Iguaçu, PR, Brazil
+pt_br:
+  experience: EXPERIÊNCIA
+  skills: COMPETÊNCIAS
+  certifications: CERTIFICAÇÕES
+  academic_background: EDUCAÇÃO
+  experience_list:
+  - title: Desenvolvedor C# ASP.NET Júnior
+    organization: Soft-TI Informática
+    date: Setembro de 2025 - Presente
+    location: Foz do Iguaçu, PR, Brasil
+    points:
+      - Desenvolveu e entregou mais de *100 novas funcionalidades* nos módulos Financeiro, Operacional, Frota e Almoxarifado utilizando C\#, 
+        ASP.NET e SQL Server.
+      - Aprimorou e modernizou um sistema ERP logístico legado, garantindo operações críticas para *mais de 20 empresas* de transporte através 
+        da adaptação de regras de negócio complexas.
+      - Otimizou a geração de relatórios operacionais criando padrões automatizados, *reduzindo o tempo de desenvolvimento em 50%* 
+        e entregando *mais de 30 relatórios personalizados*.
+      - Implementou lógica de programação para regulamentações trabalhistas complexas e gestão de ativos, assegurando a integridade 
+        dos dados e cálculos automatizados no módulo financeiro.
+      - Colaborou diretamente com stakeholders operacionais para traduzir necessidades logísticas em requisitos técnicos, 
+        focando na redução de gargalos e no aumento da eficiência operacional do sistema.
+      - Utilizou Kanban em ambiente ágil para gerenciar o fluxo de entrega contínua, acelerando os ciclos de implantação para 
+        *lançamentos diários de funcionalidades e correções de bugs críticos*.
+  - title: Desenvolvedor C# ASP.NET Estagiário
+    organization: Prefeitura Municipal de Foz do Iguaçu
+    date: Outubro de 2023 - Fevereiro de 2025
+    location: Foz do Iguaçu, PR, Brasil
+    points:
+      - Desenvolveu sistemas governamentais com impacto social, digitalizando processos e atendendo a *2 departamentos/secretarias* da 
+        administração pública.
+      - Atuou como desenvolvedor Full Stack, construindo lógica de back-end com C\#, ASP.NET e arquitetura MVC, 
+        implementando *mais de 20 novas funcionalidades*.
+      - Criou e projetou *mais de 5 interfaces de usuário* (Front-end) responsivas e focadas na usabilidade dos servidores públicos, 
+        utilizando JavaScript, jQuery, HTML/CSS e Bootstrap.
+  - title: Desenvolvedor C# ASP.NET Estagiário
+    organization: Soft-TI Informática
+    date: Setembro de 2022 - Outubro de 2022
+    location: Foz do Iguaçu, PR, Brasil
+    points:
+      - Participou de uma imersão técnica inicial na arquitetura do Sistema GTI, focada no mapeamento de regras de negócio logísticas e 
+        no suporte a rotinas básicas de desenvolvimento.
+      - Adquiriu experiência prática fundamental que estabeleceu uma base de conhecimento sobre o ERP da empresa, possibilitando o 
+        retorno posterior como Desenvolvedor Júnior.
+  skills_list:
+  - category: Linguagens
+    items: C#, JavaScript/TypeScript, Python
+  - category: Frameworks
+    items: ".NET Core, ASP.NET, Entity Framework, AngularJS"
+  - category: Bibliotecas
+    items: jQuery, Bootstrap 5
+  - category: Banco de Dados
+    items: SQL Server, MySQL, PostgreSQL
+  - category: Ferramentas
+    items: Crystal Reports
+  - category: Idiomas
+    items: Português (Nativo), Inglês (Bilíngue)
+  certifications_list:
+  - text: 'Formação ASP.Net Core: crie aplicações com C#, .NET, Entity Framework e LINQ'
+    link: https://cursos.alura.com.br/degree/certificate/3c1e4a48-d04e-4838-9223-3712a18eda09
+  - text: 'Formação C# Web: crie aplicações usando ASP.NET'
+    link: https://cursos.alura.com.br/degree/certificate/81a6d0c1-5471-4737-9128-bf34ab470ac0
+  - text: Formação Boas práticas em C#
+    link: https://cursos.alura.com.br/degree/certificate/1a356387-655d-48be-b501-26a4f1284d08
+  - text: 'Formação Bootstrap 5: desenvolvimento de websites responsivos e atraentes'
+    link: https://cursos.alura.com.br/degree/certificate/1feb17e8-6baf-4cd4-a6f7-85f77b8e5aab
+  - text: 'Formação Testes em .NET'
+    link: https://cursos.alura.com.br/degree/certificate/6a173f20-f77b-46fa-8cf3-e0032a19c27a
+  academic_list:
+  - degree: Graduação em Análise e Desenvolvimento de Sistemas
+    date: Abril de 2021 - Abril de 2025
+    institution: IFPR - Instituto Federal do Paraná
+    location: Foz do Iguaçu, PR, Brasil
