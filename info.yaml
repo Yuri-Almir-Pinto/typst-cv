@@ -13,11 +13,11 @@ en_us:
   experience_list:
   - title: Junior C# ASP.NET Developer
     organization: Soft-TI Informática
-    date: September 2025 - Present
+    date: September 2025 - June 2026
     location: Foz do Iguaçu, PR, Brazil
     points:
     - Developed and delivered *100+ new features* across Financial, Operational, Fleet, and Warehouse modules using C\#, ASP.NET, and SQL Server.
-    - Improved and modernized a legacy logistics ERP system, ensuring critical operations for *20+ transportation 
+    - Improved and modernized a legacy logistics ERP system, ensuring critical operations for *80+ transportation 
       companies* by adapting complex business rules.
     - Optimized operational report generation by creating automated standards, *reducing development time by 50%* and delivering over *30 custom reports*.
     - Implemented programming logic for complex labor regulations and asset management, ensuring data integrity 
@@ -81,12 +81,12 @@ pt_br:
   experience_list:
   - title: Desenvolvedor C# ASP.NET Júnior
     organization: Soft-TI Informática
-    date: Setembro de 2025 - Presente
+    date: Setembro de 2025 - Junho de 2026
     location: Foz do Iguaçu, PR, Brasil
     points:
       - Desenvolveu e entregou mais de *100 novas funcionalidades* nos módulos Financeiro, Operacional, Frota e Almoxarifado utilizando C\#, 
         ASP.NET e SQL Server.
-      - Aprimorou e modernizou um sistema ERP logístico legado, garantindo operações críticas para *mais de 20 empresas* de transporte através 
+      - Aprimorou e modernizou um sistema ERP logístico legado, garantindo operações críticas para *mais de 80 empresas* de transporte através 
         da adaptação de regras de negócio complexas.
       - Otimizou a geração de relatórios operacionais criando padrões automatizados, *reduzindo o tempo de desenvolvimento em 50%* 
         e entregando *mais de 30 relatórios personalizados*.
